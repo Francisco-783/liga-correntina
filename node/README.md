@@ -19,8 +19,12 @@ Los datos se guardan en memoria.
 
 - Dónde: los dos endpoints en `src/app.ts`.
 - Ejemplo a seguir: `GET /equipos` y `tests/equipos.test.ts`.
-- E2E: en `e2e/`. Una sola prueba: cargar un resultado y verlo al consultar el equipo.
-
-El pedido está incompleto a propósito: descubrí qué falta decidir.
+- E2E: en `e2e/`, una prueba por historia para cargar un resultado y consultar los partidos del equipo.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Resultados y partidos
+
+`POST /partidos` carga o reemplaza partidos validos en memoria; `GET /equipos/{id}/partidos` devuelve los partidos como local o visitante. Body invalido devuelve 400 y equipo inexistente 404.
+
+Validar con `npm test` y `npm run e2e`.

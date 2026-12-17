@@ -43,6 +43,7 @@ e2e/            servidor levantado de verdad
 
 - `strict` activo. Prohibido `any`.
 - Parámetros no usados con guion bajo (`_req`).
+- Validar tipos de entradas externas antes de usarlas; preferir `unknown` y type guards.
 
 ## Tests
 
